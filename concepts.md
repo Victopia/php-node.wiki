@@ -72,13 +72,15 @@ This page holds a list of concepts when designing the php-node framework.
 1. Integrated Data Models
 
     This is a more high level design, which involves
+
     1. A wrapper class `AbstractModel` that calls `core\Node` on change, and
     1. Validates incoming data and manipulates database with a JSON schema, and
     1. A service class `_` (Currently named with an underscore) which automatically serves all data models, and
     1. Routing policies handled by `AuthenticationResolver`.
     1. Generates a customizeable form with the designated JSON schema.
 
-    This is mainly designed around an idea that a single format of schema handles most of the coding, further logics can be dropped in on multiple levels. Some examples are:
+    This is mainly designed around an idea that a single format of schema handles most of the coding, further logics can be dropped in on multiple levels. Some examples are
+
     1. form schema in `angular-schema-form` to customize fields
     1. Extendable methods **before** and **after** CRUD operations in data models.
 
