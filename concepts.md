@@ -63,7 +63,7 @@ This page holds a list of concepts when designing the php-node framework.
 
 1. Data Object Normalization
 
-    Lets admit that `PDO` sucks, it does nothing but breaks compatibility and does not help at all. I have done two levels of normalization in these years, `core\Database` and `core\Node`. The format one is meant to be interchangeable for different databases and the latter one simply inspired by `MongoDB` and its `MongooseJS` ODM.
+    Lets admit that `PDO` sucks, it does nothing but breaks compatibility and does not help at all. I have done two levels of normalization in these years, `core\Database` and `core\Node`. The former one is meant to be interchangeable for different databases and the latter one simply inspired by `MongoDB` and its `MongooseJS` ODM.
 
     `core\Database` will be refactored into an interface when I start to support other relational databases. *Note: I'll likely start with MS SQL*
 
