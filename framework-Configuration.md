@@ -8,8 +8,6 @@ Natively it supports JSON files, and YAML is also loaded if the extension is ava
 
 The logic is simple.
 
-1. If a database connection is available, use it.
-1. Otherwise, read `FALLBACK_DIRECTORY` for a file named the same as the key
-
-    1. Checks if **system.title.json** or **system.title.yaml** exists.
-    1. Parse the file contents and use it as configuration content.
+1. If a database connection is available, query and decode the contents.
+1. If `FALLBACK_DIRECTORY . "/$key.json"` exists and readable, decodes file contents and merge `+` with the configuration object.
+1. If `FALLBACK_DIRECTORY . "/$key.yaml"` is readable and `yaml_parse_file` function exists, decodes file contents and merge `+` with the configuration object.
