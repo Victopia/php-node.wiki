@@ -32,10 +32,11 @@ This page holds a list of concepts when designing the php-node framework.
     - [PEAR Coding Standards](http://pear.php.net/manual/en/standards.php)
     - [php-fig](http://www.php-fig.org/) and the PSR-X specifications
 
-    This project implements the `__autoload` magic function and follows `PSR-4` with it.<br />
-    *TODO: Make it compatible with [spl_autoload_register](http://php.net/manual/en/function.spl-autoload-register.php)*
+    This project implements the `__autoload` magic function and follows `PSR-4` and `PSR-0` with it.<br />
 
     The current implementation of `Request` and `Response` is an abstract sense of PSR-7, will be rewritten when I have a grasp of the whole idea.
+
+    See [autoloading](https://github.com/Victopia/php-node/wiki/autoloading) for more info.
 
 1. Anti Object Oriented
 
